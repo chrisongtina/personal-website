@@ -6,7 +6,14 @@ $("#email").href = "mailto:" + email;
 $("#email span").textContent = email;
 $("#linkedin").href = linkedIn;
 $("#linkedin span").textContent = linkedIn.replace(/^https?:\/\/(www\.)?/, "");
-$("#bio").prepend(...bio.map(paragraph => textElement("p", paragraph)));
+$("#bio").prepend(...bio.map(paragraph => {
+  const p = document.createElement("p");
+  // Render paired ** markers as emphasis without interpreting HTML.
+  paragraph.split(/\*\*(.+?)\*\*/).forEach((part, i) => {
+    p.append(i % 2 ? textElement("strong", part) : part);
+  });
+  return p;
+}));
 $("#bio-linkedin").href = linkedIn;
 $("#bio-email").href = "mailto:" + email;
 $("#credit").textContent = portfolio.credit || "";

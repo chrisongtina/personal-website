@@ -5,11 +5,11 @@ const portfolio = {
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
   credit: "",
   bio: [
-    "I’m an aspiring architect and a third-year B.Arch. student at Cornell University. I love hands-on problem solving and am especially interested in sustainable, community-centered architecture and real estate development.",
-    "I fell in love with architecture on a June 2024 mission trip to Ejido Zarahemla, Mexico, with Johns Creek Korean Church. We helped build a home for Santiago, a single father of six. The next summer, I returned to help Maximo, who was raising his daughter on his own. Each family’s original home was built with just one sheet of OSB and lacked proper plumbing, electricity, and reliable road access.",
-    "Both families taught me that wherever I design in the world, my first task is to listen and understand how people live.",
-    "I was born in Korea and lived in Charlotte, Duluth, Alpharetta, Beijing, and Seoul before moving to Ithaca.",
-    "Outside the studio, I enjoy painting with watercolors and playing the acoustic guitar. I love animals and spending time in nature, especially hiking and swimming in Ithaca’s gorges. I’m up for almost any sport, and the tennis court is one of my favorite places to meet new people."
+    "I'm an aspiring architect and third-year B.Arch. student at Cornell University, passionate about hands-on problem-solving, sustainable design, community-centered architecture, and real estate development.",
+    "My passion for architecture took shape in June 2024 during a mission trip to Ejido Zarahemla, Mexico, with Johns Creek Korean Church. There, I helped build a home for Santiago, a single father of six. The following summer, I returned to help build a home for Maximo, who was caring for his daughter and his mother, who faced a serious medical condition that required amputation. Both families had been living in homes constructed with little more than a single sheet of OSB, without access to plumbing, electricity, or reliable road infrastructure.",
+    "These experiences fundamentally shaped how I see architecture. They taught me that **meaningful design begins not with buildings, but with people.** Wherever I design, I believe my first responsibility is to understand how people live, listen to their stories, and create spaces that respond to the needs of their communities.",
+    "Born in Korea, I've called Charlotte, Duluth, Alpharetta, Beijing, and Seoul home before finding my way to Ithaca. Growing up across different cities and cultures has shaped my curiosity about people, places, and the ways we experience the built environment.",
+    "Outside the studio, you'll find me climbing trees, painting with watercolors, or playing acoustic guitar. I'm always up for a sport and enjoy meeting new people on the tennis court as an active member of Cornell's recreational tennis club. I also model for Cornell Fashion Collective, which gives me another creative outlet beyond architecture."
   ],
 
   education: [
