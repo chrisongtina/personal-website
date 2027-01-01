@@ -6,7 +6,9 @@ $("#email").href = "mailto:" + email;
 $("#email span").textContent = email;
 $("#linkedin").href = linkedIn;
 $("#linkedin span").textContent = linkedIn.replace(/^https?:\/\/(www\.)?/, "");
-$("#bio").textContent = bio;
+$("#bio").prepend(...bio.map(paragraph => textElement("p", paragraph)));
+$("#bio-linkedin").href = linkedIn;
+$("#bio-email").href = "mailto:" + email;
 $("#credit").textContent = portfolio.credit || "";
 
 function textElement(tag, text) {

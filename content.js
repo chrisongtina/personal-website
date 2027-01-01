@@ -4,7 +4,11 @@ const portfolio = {
   email: "ks2483@cornell.edu",
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
   credit: "",
-  bio: "I’m interested in how buildings meet their surroundings. These studies explore small changes in the way we enter a room, look out at a landscape, or follow the light through a building.",
+  bio: [
+    "I’m an aspiring architect and a third-year B.Arch. student at Cornell University. I love hands-on problem solving and am especially interested in sustainable, community-centered architecture and real estate development.",
+    "I fell in love with architecture while helping build a home for Santiago, a single father of six, in Ejido Zarahemla, Mexico. I first went there in June 2024 on a mission trip with my home church, Johns Creek Korean Church, and returned the following summer.",
+    "I was born in Korea and lived in Charlotte, Duluth, Alpharetta, Beijing, and Seoul before moving to Ithaca. Outside the studio, I sculpt and paint with watercolors. I’m up for almost any sport, but I especially love meeting new people on the tennis court."
+  ],
 
   education: [
     {
@@ -39,6 +43,13 @@ const portfolio = {
       dates: "Aug 2024 – Present",
       location: "Ithaca, NY",
       description: "I studied how hull geometry and shell thickness affect buoyancy, strength, and weight. I also built segmented foam molds and helped cast and reinforce the concrete hull."
+    },
+    {
+      role: "Construction Volunteer",
+      organization: "Johns Creek Korean Church",
+      dates: "Jun 2025, Jun 2024",
+      location: "Ejido Zarahemla, Mexico",
+      description: "I helped build wood-framed homes for local families, from framing walls and assembling roofs to installing sheathing and furnishing interiors. I also worked on solar-powered infrastructure and built custom furniture."
     },
     {
       role: "Real Estate Investments Intern",

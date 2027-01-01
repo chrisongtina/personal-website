@@ -162,6 +162,9 @@ h1 {
 .intro img { margin-bottom: 30px }
 .intro h1 { font-size: clamp(34px, 3vw, 50px) }
 #bio { margin: 18px 0 0; max-width: 52ch; font-size: clamp(16px, 1.22vw, 20px); line-height: 1.6; font-weight: 400 }
+#bio p { margin: 0 }
+#bio p + p { margin-top: 1em }
+#bio a { color: #004aad; text-decoration: underline; text-underline-offset: 3px }
 .history { container-type: inline-size; font-size: 14px; font-weight: 400; color: var(--muted) }
 .history section + section { margin-top: 42px }
 .history h2 {
@@ -201,6 +204,7 @@ h1 {
   -webkit-tap-highlight-color: rgba(0, 74, 173, .06);
 }
 #experience summary::-webkit-details-marker { display: none }
+#experience summary:focus-visible { outline-offset: -2px }
 #experience summary::before, #experience summary::after {
   content: "";
   position: absolute;
