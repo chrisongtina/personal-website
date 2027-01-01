@@ -1,6 +1,6 @@
 # Architecture and Design Portfolio
 
-A responsive static site for GitHub Pages. The six projects are fictional design studies with AI-generated images, locations, dates, and descriptions for the starter layout.
+A responsive static site for GitHub Pages. Rain & Rhythm is followed by five fictional starter projects with AI-generated images. Edit each project’s `subheading` in `content.js` to change its subtitle across the site.
 
 ## Personalize the site
 

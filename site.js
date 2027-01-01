@@ -65,7 +65,7 @@ const tiles = projects.map((project, index) => {
   if (index > 1) img.loading = "lazy";
   setImage(img, project);
   tile.querySelector(".title").textContent = project.title;
-  tile.querySelector(".location").textContent = project.location;
+  tile.querySelector(".subheading").textContent = project.subheading;
   tile.querySelector(".year").textContent = project.year;
   $(".projects").append(tile);
   return tile;
@@ -84,9 +84,8 @@ function showProject(index) {
   setImage($("#detail img"), project);
   $("#detail h1").textContent = project.title;
   $("#detail p").textContent = project.description;
-  $("#location").textContent = project.location;
+  $("#subheading").textContent = project.subheading;
   $("#year").textContent = project.year;
-  $("#type").textContent = project.type;
   $("#next").hidden = projects.length < 2;
   $("#next").href = tiles[(index + 1) % tiles.length].href;
 

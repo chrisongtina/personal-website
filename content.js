@@ -89,21 +89,26 @@ const portfolio = {
   // Give each project a unique, permanent slug for its link.
   projects: [
     {
-      slug: "Sound & Rhythm",
-      title: "Sound & Rhythm",
-      location: "São Paulo, Brazil",
+      slug: "rain-rhythm",
+      title: "Rain & Rhythm",
       year: "Fall 2026",
-      type: "Artist Residency for 4 Musicians",
-      description: "A concrete upper floor projects over the entrance, sheltering a path around the courtyard. Sliding glass walls open the living rooms to the garden beneath the canopy of a maple tree.",
-      image: "images/courtyard-house.webp",
-      alt: "A maple casts shadows across a concrete house with timber screens."
+      subheading: "Artist Residency for Four Musicians",
+      description: "At Lina Bo Bardi’s Casa de Vidro in São Paulo, rain falls through a central opening into a pool between four practice rooms. A channel carries the water through an 80-seat outdoor auditorium, where neighbors gather for performances. Behind the house, each musician has a quiet place to sit beside the water.",
+      image: "images/rain-rhythm/model.webp",
+      alt: "Overhead view of the residency model with a circular auditorium and blue water channels.",
+      additional: [
+        { image: "images/rain-rhythm/site.webp", alt: "Site model of the residency on the wooded slope around Casa de Vidro." },
+        { image: "images/rain-rhythm/plan.webp", alt: "Floor plan showing the water channel connecting practice rooms and the auditorium." },
+        { image: "images/rain-rhythm/section.webp", alt: "Long section through the sloping site in the rain." },
+        { image: "images/rain-rhythm/views.webp", alt: "Four renderings of the living quarters, practice spaces and outdoor performance area." },
+        { image: "images/rain-rhythm/detail.webp", alt: "Close view of a model building among trees." }
+      ]
     },
     {
       slug: "tide-pavilion",
       title: "Tide Pavilion",
-      location: "Cascais, Portugal",
       year: "2025",
-      type: "Cultural",
+      subheading: "Cultural",
       description: "A curved wall hides the water on the approach to the pavilion. As the path turns, a low roof frames the Atlantic horizon and offers shade along the edge of the terrace.",
       image: "images/tide-pavilion.webp",
       alt: "A white curved wall leads to a shaded terrace overlooking the ocean."
@@ -111,9 +116,8 @@ const portfolio = {
     {
       slug: "fjord-cabin",
       title: "Fjord Cabin",
-      location: "Bergen, Norway",
       year: "2024",
-      type: "Residential",
+      subheading: "Residential",
       description: "The cabin follows a narrow shelf in the rock between the pines. A single glazed gable looks out across the fjord while solid timber walls shelter the sleeping spaces from the trail.",
       image: "images/fjord-cabin.webp",
       alt: "A dark timber cabin with a glazed gable above a misty fjord."
@@ -121,9 +125,8 @@ const portfolio = {
     {
       slug: "reading-room",
       title: "Forest Reading Room",
-      location: "Seoul, South Korea",
       year: "2024",
-      type: "Public library",
+      subheading: "Public library",
       description: "The library pairs a wall of books with a wall of trees. Long reading tables sit next to the windows, and an oak stair leads to quieter seats above the main room.",
       image: "images/reading-room.webp",
       alt: "Light from full-height windows falls across oak reading tables and shelves."
@@ -131,9 +134,8 @@ const portfolio = {
     {
       slug: "brick-hall",
       title: "Brick Hall",
-      location: "Copenhagen, Denmark",
       year: "2023",
-      type: "Civic",
+      subheading: "Civic",
       description: "Tall brick piers carry the spacing of the surrounding townhouses along a new public hall. At street level the brickwork steps back to form a sheltered entrance facing the square.",
       image: "images/brick-hall.webp",
       alt: "Red brick piers frame the deep windows of a civic building on a tree-lined street."
@@ -141,9 +143,8 @@ const portfolio = {
     {
       slug: "thermal-baths",
       title: "Thermal Baths",
-      location: "Vals, Switzerland",
       year: "2023",
-      type: "Wellness",
+      subheading: "Wellness",
       description: "A narrow opening in the roof draws daylight down one wall of the bathing room. As people move through the pool, reflected light travels across the stone.",
       image: "images/thermal-baths.webp",
       alt: "A skylight illuminates a stone wall beside a still green pool."
