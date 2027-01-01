@@ -3,7 +3,7 @@ const portfolio = {
   name: "Christina (Kieun) Song",
   email: "ks2483@cornell.edu",
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
-  credit: "Concept studies with AI-generated imagery",
+  credit: "",
   bio: "I’m interested in how buildings meet their surroundings. These studies explore small changes in the way we enter a room, look out at a landscape, or follow the light through a building.",
 
   education: [
