@@ -9,11 +9,9 @@ const portfolio = {
   },
   credit: "",
   bio: [
-    "I'm an aspiring architect and third-year B.Arch. student at Cornell University, passionate about hands-on problem-solving, sustainable design, community-centered architecture, and real estate development.",
-    "My passion for architecture took shape in June 2024 during a mission trip to Ejido Zarahemla, Mexico, with Johns Creek Korean Church. There, I helped build a home for Santiago, a single father of six. The following summer, I returned to help build a home for Maximo, who was caring for his daughter and his mother, who faced a serious medical condition that required amputation. Both families had been living in homes constructed with little more than a single sheet of OSB, without access to plumbing, electricity, or reliable road infrastructure.",
-    "These experiences fundamentally shaped how I see architecture. They taught me that **meaningful design begins not with buildings, but with people.** Wherever I design, I believe my first responsibility is to understand how people live, listen to their stories, and create spaces that respond to the needs of their communities.",
-    "Born in Korea, I've called Charlotte, Duluth, Alpharetta, Beijing, and Seoul home before finding my way to Ithaca. Growing up across different cities and cultures has shaped my curiosity about people, places, and the ways we experience the built environment.",
-    "Outside the studio, you'll find me climbing trees, painting with watercolors, or playing acoustic guitar. I'm always up for a sport and enjoy meeting new people on the tennis court as an active member of Cornell's recreational tennis club. I also model for Cornell Fashion Collective, which gives me another creative outlet beyond architecture."
+    "I'm a third-year B.Arch. student at Cornell University with a passion for sustainable design, community-centered architecture, and real estate development. I believe meaningful architecture begins with people—a perspective shaped by helping build homes for Santiago and Maximo and their families in Ejido Zarahemla, Mexico.",
+    "Born in Korea, I've called Charlotte, Duluth, Alpharetta, Beijing, and Seoul home before finding my way to Ithaca. Growing up across different cities and cultures has shaped my curiosity about people, the environments they inhabit, and what makes a place feel like home.",
+    "Outside the studio, you'll find me climbing trees, playing acoustic guitar, meeting new people on the tennis court, or throwing clay.",
   ],
 
   education: [
