@@ -26,6 +26,13 @@ const portfolio = {
 
   experience: [
     {
+      role: "Real Estate Investments Intern",
+      organization: "NH Investment & Securities",
+      dates: "Jun 2026 – Jul 2026",
+      location: "Yeouido, Seoul",
+      description: "I evaluated land acquisitions for a logistics center expansion and a hotel development. I prepared investor materials comparing financing structures, collateral, and investment risks."
+    },
+    {
       role: "Architecture Lead",
       organization: "CU Sustainable Design Project Team",
       dates: "Jan 2026 – Present",
@@ -40,11 +47,18 @@ const portfolio = {
       description: "I led a class of 77 students in designing and building a 100-foot installation on a $3,500 budget. We used fabric under tension to bring the “Veiled” concept to life and invited visitors to walk through the structure."
     },
     {
-      role: "Mold & Analysis Subteam Member",
-      organization: "CU Concrete Canoe Project Team",
-      dates: "Aug 2024 – Present",
+      role: "Housing Construction & Maintenance Volunteer",
+      organization: "Second Wind Cottages",
+      dates: "Aug 2025 – Present",
       location: "Ithaca, NY",
-      description: "I studied how hull geometry and shell thickness affect buoyancy, strength, and weight. I also built segmented foam molds and helped cast and reinforce the concrete hull."
+      description: "I volunteered monthly at this faith-based transitional housing community for formerly incarcerated and unhoused residents. I helped lay a community building’s gravel foundation, maintained the grounds, and cleared cottages for new residents."
+    },
+    {
+      role: "Student Head Monitor",
+      organization: "Cornell AAP Information Technology",
+      dates: "Aug 2025 – Present",
+      location: "Ithaca, NY",
+      description: "I lead a team of 15 student workers at Cornell AAP. We handle large-format plotting, equipment checkout, software troubleshooting, and access to documentation spaces."
     },
     {
       role: "Construction Volunteer",
@@ -54,25 +68,11 @@ const portfolio = {
       description: "I helped build wood-framed homes for local families, from framing walls and assembling roofs to installing sheathing and furnishing interiors. I also worked on solar-powered infrastructure and built custom furniture."
     },
     {
-      role: "Housing Construction & Maintenance Volunteer",
-      organization: "Second Wind Cottages",
-      dates: "Aug 2025 – Present",
+      role: "Mold & Analysis Subteam Member",
+      organization: "CU Concrete Canoe Project Team",
+      dates: "Aug 2024 – Present",
       location: "Ithaca, NY",
-      description: "I volunteered monthly at this faith-based transitional housing community for formerly incarcerated and unhoused residents. I helped lay a community building’s gravel foundation, maintained the grounds, and cleared cottages for new residents."
-    },
-    {
-      role: "Real Estate Investments Intern",
-      organization: "NH Investment & Securities",
-      dates: "Jun 2026 – Jul 2026",
-      location: "Yeouido, Seoul",
-      description: "I evaluated land acquisitions for a logistics center expansion and a hotel development. I prepared investor materials comparing financing structures, collateral, and investment risks."
-    },
-    {
-      role: "Student Head Monitor",
-      organization: "Cornell AAP Information Technology",
-      dates: "Aug 2025 – Present",
-      location: "Ithaca, NY",
-      description: "I lead a team of 15 student workers at Cornell AAP. We handle large-format plotting, equipment checkout, software troubleshooting, and access to documentation spaces."
+      description: "I studied how hull geometry and shell thickness affect buoyancy, strength, and weight. I also built segmented foam molds and helped cast and reinforce the concrete hull."
     },
     {
       role: "Community Group Leader",
