@@ -114,7 +114,7 @@ function render(event) {
     img.hidden = !photo;
     if (photo) setImage(img, photo);
   }
-  const title = collection ? "Architecture Portfolio" : projects[index]?.title || navLink.textContent;
+  const title = collection ? "Architecture and Design Portfolio" : projects[index]?.title || navLink.textContent;
   document.title = owner + " — " + title;
 
   if (collection && returnPosition) {

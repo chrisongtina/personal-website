@@ -1,4 +1,4 @@
-# Architecture portfolio
+# Architecture and Design Portfolio
 
 A responsive static site for GitHub Pages. The six projects are fictional design studies with AI-generated images, locations, dates, and descriptions for the starter layout.
 
