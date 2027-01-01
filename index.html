@@ -3,48 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Art portfolio</title>
+  <title>Architecture Portfolio</title>
+  <meta name="description" content="A selection of architectural projects and design studies.">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="content.js"></script>
   <script defer src="site.js"></script>
 </head>
 <body>
-  <main>
-    <div id="scene"></div>
-    <header>
-      <a href="./" class="brand">
-        <svg width="46" height="36" viewBox="0 0 46 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M1 31 17 5 33 31H8L24 5 41 31H37M14 22h13"/>
-        </svg>
-        <span id="name"></span>
+  <header>
+    <a class="identity" href="#work">
+      <img src="mark.svg" width="42" height="42" alt="">
+      <span><strong data-name></strong>Architecture Portfolio</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Projects</a>
+      <a href="#about">About</a>
+      <a data-contact target="_blank" rel="noopener">
+        Contact
+        <svg class="arrow diagonal" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
       </a>
-      <nav>
-        <button data-open="gallery">Work</button>
-        <button data-open="about">About</button>
-        <a class="contact">Contact <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1M2 1H11V10" stroke="currentColor" fill="none"/></svg></a>
-      </nav>
-    </header>
-    <section aria-live="polite">
-      <div id="meta"></div>
-      <h1></h1>
-    </section>
-    <footer>
-      <button data-open="gallery" class="all"><i></i>All work</button>
-      <div class="controls">
-        <span id="position"></span><div class="track"><div></div></div><span id="total"></span>
-        <button id="prev" aria-label="Previous artwork">←</button>
-        <button id="next" aria-label="Next artwork">→</button>
+    </nav>
+  </header>
+
+  <main tabindex="-1">
+    <section id="collection">
+      <div class="heading">
+        <h1>Selected Works</h1>
+        <div class="views" role="group" aria-label="Project layout">
+          <button data-view="grid" aria-pressed="true" aria-label="Grid view">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/>
+            </svg>
+            <span>Grid</span>
+          </button>
+          <button data-view="list" aria-pressed="false" aria-label="List view">
+            <svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M0 2h16M0 8h16M0 14h16"/>
+            </svg>
+            <span>List</span>
+          </button>
+        </div>
       </div>
-    </footer>
+      <div class="projects" data-layout="grid"></div>
+      <noscript>Enable JavaScript to view the projects.</noscript>
+    </section>
+
+    <section id="profile" class="split" hidden>
+      <img class="feature" alt="">
+      <div>
+        <h1 data-name></h1>
+        <p></p>
+        <a class="text-link" data-contact target="_blank" rel="noopener">
+          Get in touch
+          <svg class="arrow diagonal" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <article id="detail" hidden>
+      <div class="project-nav">
+        <a href="#work">
+          <svg class="arrow reverse" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+          All projects
+        </a>
+        <a id="next">
+          Next project
+          <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="split">
+        <img class="feature" alt="">
+        <div>
+          <h1></h1>
+          <p></p>
+          <dl>
+            <dt>Location</dt><dd id="location"></dd>
+            <dt>Year</dt><dd id="year"></dd>
+            <dt>Type</dt><dd id="type"></dd>
+          </dl>
+        </div>
+      </div>
+      <div id="additional"></div>
+    </article>
   </main>
-  <dialog id="gallery" aria-label="All work">
-    <button class="close" aria-label="Close">×</button>
-    <h2>All work</h2>
-    <div id="grid"></div>
-  </dialog>
-  <dialog id="about" aria-label="About">
-    <button class="close" aria-label="Close">×</button>
-    <h2></h2><p></p><a class="contact">Contact <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1M2 1H11V10" stroke="currentColor" fill="none"/></svg></a>
-  </dialog>
+
+  <template id="tile">
+    <a class="project">
+      <span class="picture"><img alt=""></span>
+      <span class="title"></span>
+      <span class="location"></span>
+      <span class="year"></span>
+      <svg class="arrow diagonal" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+    </a>
+  </template>
+
+  <footer>
+    <span>© <span data-name></span><small id="credit"></small></span>
+    <button id="top">
+      Back to top
+      <svg class="arrow up" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+    </button>
+  </footer>
 </body>
 </html>

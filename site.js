@@ -1,58 +1,102 @@
 const $ = selector => document.querySelector(selector);
-const {name: artist, bio, contact, works} = portfolio;
-document.title = artist + " — Portfolio";
-$("#name").textContent = $("#about h2").textContent = artist;
-$("#about p").textContent = bio;
-document.querySelectorAll(".contact").forEach(a => a.href = contact);
+const { name: owner, contact, bio, projects } = portfolio;
 
-const number = n => String(n).padStart(2, "0");
-let current = 0;
-function show(index) {
-  current = (index + works.length) % works.length;
-  const work = works[current];
-  [...$("#scene").children].forEach((img, i) => {
-    img.classList.toggle("active", i === current);
-    img.setAttribute("aria-hidden", i !== current);
-  });
-  $("h1").textContent = work.title;
-  $("#meta").textContent = work.category + "    /    " + work.year;
-  $("#position").textContent = number(current + 1);
-  $(".track div").style.width = (current + 1) * 100 / works.length + "%";
+document.querySelectorAll("[data-name]").forEach(el => el.textContent = owner);
+document.querySelectorAll("[data-contact]").forEach(link => {
+  link.href = contact;
+  if (contact.startsWith("mailto:")) link.removeAttribute("target");
+  if (contact.startsWith("https://github.com/")) link.title = "GitHub profile";
+});
+$("#profile p").textContent = bio;
+$("#credit").textContent = portfolio.credit || "";
+
+function setImage(img, data) {
+  img.src = data.image;
+  img.alt = data.alt;
 }
-works.forEach((work, index) => {
-  const image = new Image();
-  image.alt = work.alt;
-  image.src = work.image;
-  $("#scene").append(image);
-  const card = document.createElement("button");
-  card.append(image.cloneNode(), work.title);
-  card.onclick = () => {
-    show(index);
-    $("#gallery").close();
-  };
-  $("#grid").append(card);
+
+let returnPosition;
+const tiles = projects.map((project, index) => {
+  const tile = $("#tile").content.firstElementChild.cloneNode(true);
+  tile.href = "#project/" + project.slug;
+  tile.addEventListener("click", () => {
+    returnPosition = { tile, scrollY: window.scrollY };
+  });
+  const img = tile.querySelector("img");
+  if (index > 1) img.loading = "lazy";
+  setImage(img, project);
+  tile.querySelector(".title").textContent = project.title;
+  tile.querySelector(".location").textContent = project.location;
+  tile.querySelector(".year").textContent = project.year;
+  $(".projects").append(tile);
+  return tile;
 });
-$("#total").textContent = number(works.length);
-show(0);
-$("#prev").onclick = () => show(current - 1);
-$("#next").onclick = () => show(current + 1);
-document.querySelectorAll("[data-open]").forEach(button => {
-  button.onclick = () => $("#" + button.dataset.open).showModal();
+
+const views = document.querySelectorAll("[data-view]");
+views.forEach(button => {
+  button.addEventListener("click", () => {
+    $(".projects").dataset.layout = button.dataset.view;
+    views.forEach(view => view.setAttribute("aria-pressed", view === button));
+  });
 });
-document.querySelectorAll(".close").forEach(button => {
-  button.onclick = () => button.closest("dialog").close();
-});
-document.onkeydown = event => {
-  if ($("dialog[open]")) return;
-  if (event.key === "ArrowRight") show(current + 1);
-  if (event.key === "ArrowLeft") show(current - 1);
-};
-let start;
-$("main").ontouchstart = e => start = e.touches[0];
-$("main").ontouchend = e => {
-  const end = e.changedTouches[0];
-  const dx = start.clientX - end.clientX;
-  if (Math.abs(dx) > Math.max(55, Math.abs(start.clientY - end.clientY))) {
-    show(current + Math.sign(dx));
+
+function showProject(index) {
+  const project = projects[index];
+  setImage($("#detail img"), project);
+  $("#detail h1").textContent = project.title;
+  $("#detail p").textContent = project.description;
+  $("#location").textContent = project.location;
+  $("#year").textContent = project.year;
+  $("#type").textContent = project.type;
+  $("#next").hidden = projects.length < 2;
+  $("#next").href = tiles[(index + 1) % tiles.length].href;
+
+  $("#additional").replaceChildren();
+  for (const photo of project.additional || []) {
+    const img = new Image();
+    img.loading = "lazy";
+    setImage(img, photo);
+    $("#additional").append(img);
   }
-};
+}
+
+history.scrollRestoration = "manual";
+function render(event) {
+  const index = projects.findIndex(p => location.hash === "#project/" + p.slug);
+  const about = location.hash === "#about";
+  const collection = !about && index === -1;
+
+  $("#collection").hidden = !collection;
+  $("#profile").hidden = !about;
+  $("#detail").hidden = index === -1;
+  $('nav [aria-current]')?.removeAttribute("aria-current");
+  const active = about ? 'nav [href="#about"]' : 'nav [href="#work"]';
+  $(active).setAttribute("aria-current", "page");
+
+  if (index !== -1) {
+    showProject(index);
+  } else if (about) {
+    const photo = portfolio.profileImage || projects[0];
+    $("#profile img").hidden = !photo;
+    if (photo) setImage($("#profile img"), photo);
+  }
+  const title = about ? "About" : projects[index]?.title || "Architecture Portfolio";
+  document.title = owner + " — " + title;
+
+  if (collection && returnPosition) {
+    window.scrollTo(0, returnPosition.scrollY);
+    returnPosition.tile.focus({ preventScroll: true });
+    returnPosition = null;
+  } else {
+    window.scrollTo(0, 0);
+    if (event) $("main").focus({ preventScroll: true });
+  }
+}
+
+window.addEventListener("hashchange", render);
+render();
+
+$("#top").addEventListener("click", () => {
+  $(".identity").focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+});
