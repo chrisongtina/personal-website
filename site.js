@@ -1,19 +1,44 @@
 const $ = selector => document.querySelector(selector);
-const { name: owner, email, linkedIn, resume, bio, projects } = portfolio;
+const { name: owner, email, linkedIn, bio, education, experience, projects } = portfolio;
 
 document.querySelectorAll("[data-name]").forEach(el => el.textContent = owner);
 $("#email").href = "mailto:" + email;
 $("#email span").textContent = email;
 $("#linkedin").href = linkedIn;
 $("#linkedin span").textContent = linkedIn.replace(/^https?:\/\/(www\.)?/, "");
-$("#resume").href = resume || "mailto:" + email + "?subject=CV%20request";
-if (resume) {
-  $("#resume span").textContent = "View résumé (PDF)";
-  $("#resume").target = "_blank";
-  $("#resume").rel = "noopener";
-}
-$("#profile p").textContent = bio;
+$("#bio").textContent = bio;
 $("#credit").textContent = portfolio.credit || "";
+
+function textElement(tag, text) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  return element;
+}
+
+for (const entry of education) {
+  const item = document.createElement("li");
+  const heading = document.createElement("div");
+  heading.className = "entry-heading";
+  heading.append(textElement("h3", entry.school), textElement("span", entry.dates));
+  item.append(heading, textElement("p", entry.college + " · " + entry.location),
+    textElement("strong", entry.degree));
+  if (entry.minors) item.append(textElement("p", entry.minors));
+  if (entry.gpa) item.append(textElement("p", "GPA " + entry.gpa));
+  $("#education").append(item);
+}
+
+for (const job of experience) {
+  const item = document.createElement("li");
+  const details = document.createElement("details");
+  const summary = document.createElement("summary");
+  const heading = document.createElement("span");
+  heading.className = "entry-heading";
+  heading.append(textElement("strong", job.role), textElement("span", job.dates));
+  summary.append(heading, textElement("span", job.organization + " · " + job.location));
+  details.append(summary, textElement("p", job.description));
+  item.append(details);
+  $("#experience").append(item);
+}
 
 function setImage(img, data) {
   img.src = data.image;

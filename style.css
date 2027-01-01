@@ -151,7 +151,76 @@ h1 {
   .project:hover .arrow { translate: 2px -2px }
 }
 
-/* Profile and individual projects */
+/* About */
+#profile {
+  display: grid;
+  grid-template-columns: 42fr 52fr;
+  align-items: start;
+  gap: 6%;
+  margin-top: clamp(36px, 4vw, 72px);
+}
+.intro img { margin-bottom: 30px }
+.intro h1 { font-size: clamp(34px, 3vw, 50px) }
+#bio { margin: 18px 0 0; max-width: 52ch; font-size: clamp(16px, 1.22vw, 20px); line-height: 1.6; font-weight: 400 }
+.history { container-type: inline-size; font-size: 14px; font-weight: 400; color: var(--muted) }
+.history section + section { margin-top: 42px }
+.history h2 {
+  font-size: clamp(26px, 2vw, 32px);
+  font-weight: 490;
+  line-height: 1.1;
+  letter-spacing: -.05em;
+  margin: 0 0 20px;
+  color: var(--ink);
+}
+.history ul { list-style: none; margin: 0; padding: 0 }
+.history li { border-top: 1px solid var(--line) }
+.entry-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 18px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.history h3, .history strong {
+  color: var(--ink);
+  font-weight: 535;
+  font-size: clamp(17px, 1.25vw, 21px);
+  letter-spacing: -.035em;
+  margin: 0;
+}
+#education li { padding-top: 18px }
+#education p { margin: 3px 0 0 }
+#education strong { display: block; font-size: 15px; margin-top: 14px; font-weight: 480 }
+#experience { border-bottom: 1px solid var(--line) }
+#experience summary {
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+  padding: 19px 36px 19px 0;
+  -webkit-tap-highlight-color: rgba(0, 74, 173, .06);
+}
+#experience summary::-webkit-details-marker { display: none }
+#experience summary::before, #experience summary::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 1.5px;
+  right: 2px;
+  top: 50%;
+  background: var(--ink);
+}
+#experience summary::after { transform: rotate(90deg) }
+#experience [open] summary::after { display: none }
+#experience summary:hover strong, #experience [open] strong { color: #004aad }
+#experience p { margin: 0 36px 22px 0; max-width: 65ch; line-height: 1.6; color: var(--ink); font-size: 15px }
+@container (max-width: 460px) {
+  .entry-heading { flex-direction: column }
+  #experience summary { padding-right: 28px }
+  #experience p { margin-right: 0 }
+}
+
+/* Contact and individual projects */
 .project-nav { margin: 32px 0; font-size: 14px }
 .split {
   display: grid;
@@ -184,6 +253,8 @@ footer span { color: var(--muted) }
 #credit:not(:empty) { margin-top: 4px }
 
 @media (max-width: 900px) {
+  #profile { grid-template-columns: 1fr; gap: 42px; margin-top: 30px }
+  .intro img { margin-bottom: 24px }
   .split { grid-template-columns: 1fr; gap: 32px }
   .split p { max-width: 65ch }
 }

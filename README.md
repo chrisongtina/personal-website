@@ -9,9 +9,9 @@ A responsive static site for GitHub Pages. The six projects are fictional design
 3. Replace the entries in `projects` in display order. The first project provides the About image unless you set a separate `profileImage` as shown below. Give each project a permanent, unique `slug` using lowercase letters, numbers, and hyphens. Its link ends in `#project/your-slug`.
 4. Update the sample image credit in `content.js` when you replace the examples. Set it to an empty string to hide it.
 
-### Add a CV or résumé
+### Update education and experience
 
-Upload a public copy of your CV as `resume.pdf` beside `index.html` and set `resume: "resume.pdf"` in [content.js](content.js). You can also use a public HTTPS link. If the field is empty, the About page lets visitors request a CV by email.
+Edit `education` and `experience` in [content.js](content.js). The About page lists entries in the order shown in the file. Each role expands to show its `description`. The `minors` and `gpa` fields are optional.
 
 ### Include drawings or more photos
 

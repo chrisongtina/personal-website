@@ -3,9 +3,65 @@ const portfolio = {
   name: "Christina (Kieun) Song",
   email: "ks2483@cornell.edu",
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
-  resume: "resume.pdf",
   credit: "Concept studies with AI-generated imagery",
   bio: "I’m interested in how buildings meet their surroundings. These studies explore small changes in the way we enter a room, look out at a landscape, or follow the light through a building.",
+
+  education: [
+    {
+      school: "Cornell University",
+      college: "College of Architecture, Art, and Planning",
+      location: "Ithaca, NY",
+      dates: "Expected Dec 2029",
+      degree: "Bachelor of Architecture",
+      minors: "Minors in Real Estate and Fine Arts",
+      gpa: "3.73/4.30"
+    }
+  ],
+
+  experience: [
+    {
+      role: "Architecture Lead",
+      organization: "CU Sustainable Design Project Team",
+      dates: "Jan 2026 – Present",
+      location: "Ithaca, NY",
+      description: "I lead an eight-person architecture team designing modular bike shelters for Ithaca. We test the design with 3D-printed models and CNC-milled prototypes before building at full scale."
+    },
+    {
+      role: "Construction Lead",
+      organization: "Dragon Day 2026",
+      dates: "Jan 2026 – Mar 2026",
+      location: "Ithaca, NY",
+      description: "I led a class of 77 students in designing and building a 100-foot installation on a $3,500 budget. We used fabric under tension to bring the “Veiled” concept to life and invited visitors to walk through the structure."
+    },
+    {
+      role: "Mold & Analysis Subteam Member",
+      organization: "CU Concrete Canoe Project Team",
+      dates: "Aug 2024 – Present",
+      location: "Ithaca, NY",
+      description: "I studied how hull geometry and shell thickness affect buoyancy, strength, and weight. I also built segmented foam molds and helped cast and reinforce the concrete hull."
+    },
+    {
+      role: "Real Estate Investments Intern",
+      organization: "NH Investment & Securities",
+      dates: "Jun 2026 – Jul 2026",
+      location: "Yeouido, Seoul",
+      description: "I evaluated land acquisitions for a logistics center expansion and a hotel development. I prepared investor materials comparing financing structures, collateral, and investment risks."
+    },
+    {
+      role: "Student Head Monitor",
+      organization: "Cornell AAP Information Technology",
+      dates: "Aug 2025 – Present",
+      location: "Ithaca, NY",
+      description: "I lead a team of 15 student workers at Cornell AAP. We handle large-format plotting, equipment checkout, software troubleshooting, and access to documentation spaces."
+    },
+    {
+      role: "Community Group Leader",
+      organization: "Cornell CRU",
+      dates: "Aug 2024 – Present",
+      location: "Ithaca, NY",
+      description: "I lead a weekly Bible study for 20 students and mentor group members. I also took part in Palisades Fire relief work with Samaritan’s Purse."
+    }
+  ],
 
   // Example design studies. Replace these with your work in display order.
   // Give each project a unique, permanent slug for its link.
