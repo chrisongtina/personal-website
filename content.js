@@ -3,6 +3,10 @@ const portfolio = {
   name: "Christina (Kieun) Song",
   email: "ks2483@cornell.edu",
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
+  profileImage: {
+    image: "images/roof-build.webp",
+    alt: "Christina holding a hammer on a roof with two fellow volunteers."
+  },
   credit: "",
   bio: [
     "I'm an aspiring architect and third-year B.Arch. student at Cornell University, passionate about hands-on problem-solving, sustainable design, community-centered architecture, and real estate development.",
