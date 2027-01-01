@@ -11,7 +11,7 @@ const portfolio = {
   bio: [
     "I'm a third-year B.Arch. student at Cornell University with a passion for sustainable design, community-centered architecture, and real estate development. I believe meaningful architecture begins with people—a perspective shaped by helping build homes for Santiago and Maximo and their families in Ejido Zarahemla, Mexico.",
     "Born in Korea, I've called Charlotte, Duluth, Alpharetta, Beijing, and Seoul home before finding my way to Ithaca. Growing up across different cities and cultures has shaped my curiosity about people, the environments they inhabit, and what makes a place feel like home.",
-    "Outside the studio, you'll find me climbing trees, playing acoustic guitar, meeting new people on the tennis court, or throwing clay.",
+    "Outside the studio, you'll find me climbing trees, playing acoustic guitar, meeting new friends on the tennis court, or throwing clay.",
   ],
 
   education: [
