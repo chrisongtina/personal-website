@@ -1,0 +1,9 @@
+[data-edit], [data-photo], [data-entry] { cursor:pointer; outline-offset:4px }
+[data-edit] { cursor:text; min-width:1ch }
+[data-edit]:empty::before { content:attr(data-edit); color:#8390a1 }
+[data-edit]:hover, [data-photo]:hover, [data-entry]:hover { outline:1.5px dashed #4880c8 }
+[data-edit]:focus, [data-photo].over { outline:2px solid #004aad; background:#edf5ff }
+[data-photo].over { opacity:.55 }
+.project:hover .picture img { transform:none }
+.picture [data-photo] { outline-offset:-4px }
+[data-edit]:empty { display:inline-block }

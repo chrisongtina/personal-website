@@ -1,0 +1,9 @@
+{
+  "name": "Portfolio editor",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postStartCommand": "nohup node .devcontainer/editor/server.mjs >/tmp/portfolio-editor.log 2>&1 </dev/null &",
+  "forwardPorts": [4173],
+  "portsAttributes": {
+    "4173": { "label": "Portfolio editor", "onAutoForward": "openBrowser" }
+  }
+}

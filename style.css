@@ -299,3 +299,7 @@ footer span { color: var(--muted) }
 @media (prefers-reduced-motion: reduce) {
   .picture img, .project .arrow { transition: none }
 }
+
+/* Preserve paragraph breaks typed in the editor. */
+#bio p, #detail p, #experience p { white-space: pre-line }
+.title, .subheading, h1, #bio, #detail p, .history { overflow-wrap: anywhere }

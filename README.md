@@ -2,6 +2,25 @@
 
 A responsive static site for GitHub Pages. Rain & Rhythm is followed by five fictional starter projects with AI-generated images. Edit each project’s `subheading` in `content.js` to change its subtitle across the site.
 
+## [Open the private portfolio editor](https://codespaces.new/chrisongtina/personal-website?quickstart=1)
+
+1. Sign in to GitHub as **chrisongtina**. Create a codespace on **main** the first time, then resume the same one on later visits. The smallest machine is enough.
+2. The editor starts automatically. If a new tab doesn't open, choose **Ports** in the bottom panel and open **Portfolio editor** on **4173** in your browser. Keep its visibility **Private**. Anyone given access to that port could publish using the codespace's permissions.
+3. Click text on the page to type. Use **Enter** to finish and **Shift+Enter** for a new line in a description. Click a project photo to open it. Select **About** to manage the bio, education and experience, or **Contact** to edit both links.
+4. Use **Add project** or drag a row in the sidebar to change the order. Drag photos onto the upload area or onto an existing photo to replace it. The first photo is the cover. The **…** menu includes moves, image descriptions and removal.
+5. Check **Desktop**, **Mobile** and **Preview**. Select **Publish → Publish to GitHub** when ready. Follow the [Pages deployment](https://github.com/chrisongtina/personal-website/actions) and check the [live portfolio](https://chrisongtina.github.io/personal-website/).
+6. [Stop the codespace](https://github.com/codespaces) when done to conserve compute hours. GitHub applies account quotas and may charge for usage beyond the included amounts if billing is enabled.
+
+Drafts stay in the same browser and codespace URL. Wait for **Draft saved locally** before closing. Keep one editing tab open at a time. If main changes elsewhere, download the old draft when prompted and reapply your edits to the newest version. Draft downloads are for reference.
+
+Use JPG, PNG, WebP or GIF files up to 15 MB each and 45 MB per publish. Uploaded files are public after publishing, including embedded metadata. Removing a project or photo from the page leaves the underlying files in the repository.
+
+### How publishing works
+
+The editor uses the private Codespaces port and its GitHub sign-in. No access token goes in the page. The server reads the latest main branch and publishes the content and new images together in one commit as chrisongtina. It leaves the workspace files and staging area alone. If you also edit files manually, pull main first. The editor rewrites the portfolio object in content.js on publish, so keep custom behavior in site.js.
+
+If your codespace predates the editor, create a new one from main. To restart the editor manually, run `node .devcontainer/editor/server.mjs` in the repository terminal.
+
 ## Personalize the site
 
 1. In [content.js](content.js), set `name`, `bio`, `email`, and `linkedIn`. Enter the email address without a `mailto:` prefix.

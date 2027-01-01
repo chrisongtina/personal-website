@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio editor</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/editor.css">
+  <script defer src="/snapshot.js"></script>
+  <script defer src="/editor.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <button id="menu" aria-label="Show pages" data-icon="menu"></button>
+      <img id="logo" hidden alt="">
+      <div><strong>Portfolio editor</strong><small id="status" role="status">Connecting to GitHub…</small></div>
+    </div>
+    <div class="switch" aria-label="Preview size" role="group">
+      <button id="desktop" aria-label="Desktop" aria-pressed="true" data-icon="desktop"><span>Desktop</span></button>
+      <button id="mobile" aria-label="Mobile" aria-pressed="false" data-icon="mobile"><span>Mobile</span></button>
+    </div>
+    <div class="actions">
+      <button id="undo" disabled data-icon="undo" title="Undo" aria-label="Undo"></button>
+      <button id="redo" disabled data-icon="redo" title="Redo" aria-label="Redo"></button>
+      <button id="preview" data-icon="eye" aria-label="Preview"><span>Preview</span></button>
+      <button id="publish" class="primary" disabled>Publish</button>
+    </div>
+  </header>
+  <main>
+    <aside aria-label="Editor tools">
+      <div id="tools"></div>
+      <div class="bottom">
+        <button id="discard" data-icon="restore" disabled>Discard draft</button>
+        <a href="https://chrisongtina.github.io/personal-website/" target="_blank" rel="noopener">View live site ↗</a>
+      </div>
+    </aside>
+    <section id="canvas" aria-label="Portfolio canvas">
+      <div id="paper"></div>
+    </section>
+  </main>
+  <div id="message" role="status" hidden></div>
+  <dialog>
+    <form method="dialog">
+      <div class="dialog-title"><h2></h2><button id="close" type="button" aria-label="Close" data-icon="x"></button></div>
+      <div id="fields"></div>
+      <div class="dialog-actions">
+        <button id="cancel" type="button">Cancel</button>
+        <button id="save" class="primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

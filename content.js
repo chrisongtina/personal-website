@@ -1,6 +1,9 @@
 // Edit the About and Contact pages here.
 const portfolio = {
   name: "Christina (Kieun) Song",
+  tagline: "Architecture and Design Portfolio",
+  heading: "Selected Works",
+  outreach: "I'm always open to new opportunities, collaborations, and conversations. Feel free to connect with me on LinkedIn or reach out by email!",
   email: "ks2483@cornell.edu",
   linkedIn: "https://www.linkedin.com/in/kieun-christina-song",
   profileImage: {

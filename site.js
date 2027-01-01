@@ -14,8 +14,21 @@ $("#bio").prepend(...bio.map(paragraph => {
   });
   return p;
 }));
-$("#bio-linkedin").href = linkedIn;
-$("#bio-email").href = "mailto:" + email;
+$("#tagline").textContent = portfolio.tagline;
+$(".heading h1").textContent = portfolio.heading;
+for (const part of portfolio.outreach.split(/\b(LinkedIn|email)\b/)) {
+  if (part === "LinkedIn" || part === "email") {
+    const link = textElement("a", part);
+    link.href = part === "email" ? "mailto:" + email : linkedIn;
+    if (part === "LinkedIn") {
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+    $("#outreach").append(link);
+  } else {
+    $("#outreach").append(part);
+  }
+}
 $("#credit").textContent = portfolio.credit || "";
 
 function textElement(tag, text) {
@@ -29,7 +42,7 @@ for (const entry of education) {
   const heading = document.createElement("div");
   heading.className = "entry-heading";
   heading.append(textElement("h3", entry.school), textElement("span", entry.dates));
-  item.append(heading, textElement("p", entry.college + " · " + entry.location),
+  item.append(heading, textElement("p", [entry.college, entry.location].filter(Boolean).join(" · ")),
     textElement("strong", entry.degree));
   if (entry.minors) item.append(textElement("p", entry.minors));
   if (entry.gpa) item.append(textElement("p", "GPA " + entry.gpa));
@@ -43,7 +56,7 @@ for (const job of experience) {
   const heading = document.createElement("span");
   heading.className = "entry-heading";
   heading.append(textElement("strong", job.role), textElement("span", job.dates));
-  summary.append(heading, textElement("span", job.organization + " · " + job.location));
+  summary.append(heading, textElement("span", [job.organization, job.location].filter(Boolean).join(" · ")));
   details.append(summary, textElement("p", job.description));
   item.append(details);
   $("#experience").append(item);
@@ -122,7 +135,7 @@ function render(event) {
     img.hidden = !photo;
     if (photo) setImage(img, photo);
   }
-  const title = collection ? "Architecture and Design Portfolio" : projects[index]?.title || navLink.textContent;
+  const title = collection ? portfolio.tagline : projects[index]?.title || navLink.textContent;
   document.title = owner + " — " + title;
 
   if (collection && returnPosition) {

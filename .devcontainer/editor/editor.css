@@ -1,0 +1,97 @@
+@font-face { font-family: Inter; src: url('/font.woff2'); font-weight: 100 900 }
+:root { --ink:#1b2330; --blue:#004aad; --muted:#647083; --line:#e2e6ec; --soft:#edf4ff; --bar:72px }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; color:var(--ink); font:450 14px/1.5 Inter,Arial,sans-serif; letter-spacing:-.015em; overflow:hidden }
+button,input,textarea { font:inherit; color:inherit; letter-spacing:inherit }
+button,a { cursor:pointer; transition:background .15s, color .15s }
+button { border:none; background:none; display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:8px 11px; min-height:36px; font-weight:530; border-radius:7px }
+button:disabled { opacity:.4; cursor:default }
+button:hover:enabled, .row:hover { background:#f0f3f8 }
+button:focus-visible, a:focus-visible, input:focus, textarea:focus { outline:2px solid var(--blue); outline-offset:1px }
+svg { width:17px; height:17px; flex-shrink:0 }
+a { text-decoration:none; color:var(--blue) }
+a:hover { text-decoration:underline }
+header,.brand,.switch,.actions,.bottom,.dialog-title,.dialog-actions,.row { display:flex; align-items:center }
+header { height:var(--bar); border-bottom:1px solid var(--line); justify-content:space-between; padding:0 22px; gap:10px; background:white }
+.brand { gap:12px }
+#logo { width:23px }
+.brand strong { font-size:16px; font-weight:620; letter-spacing:-.035em }
+small { display:block; color:var(--muted); font-size:12px }
+.switch { position:absolute; left:50%; transform:translateX(-50%); border-radius:9px; padding:4px; background:#eff2f6 }
+.switch button { min-height:30px; font-size:13px; color:var(--muted); padding:6px 14px }
+.switch [aria-pressed=true] { background:#fff; box-shadow:0 1px 4px #15315721; color:var(--ink) }
+#preview { margin:0 10px }
+.primary, .primary:disabled { background:var(--blue); color:white; padding:9px 19px }
+.primary:hover:enabled { background:#003c8a }
+#menu {display:none}
+main { display:flex; height:calc(100dvh - var(--bar)) }
+aside { width:284px; flex-shrink:0; display:flex; flex-direction:column; border-right:1px solid var(--line); background:white }
+#tools { flex:1; overflow:auto; padding:18px 15px; scrollbar-width:thin }
+h3 { margin:6px 9px 11px; font-size:12px; font-weight:600; color:var(--muted); letter-spacing:.055em; text-transform:uppercase }
+hr { border:0; border-top:1px solid var(--line); margin:20px 7px }
+#tools>button { width:100%; justify-content:flex-start; gap:12px; padding:10px 11px }
+.active,.active:hover:enabled { color:var(--blue); background:var(--soft) }
+.row { min-height:54px; gap:1px; padding:4px; border-radius:8px; margin:2px 0 }
+.row button { min-width:0; padding:5px; background:transparent !important }
+.row button:hover { color:var(--blue) }
+.row .open { flex:1; gap:10px; justify-content:flex-start; font-size:13px }
+.row span { text-overflow:ellipsis; white-space:nowrap; overflow:hidden }
+.row img { width:44px; height:34px; object-fit:cover; border-radius:3px; background:#eff2f6; pointer-events:none }
+.row .grip { color:#99a4b5; cursor:grab; width:14px }
+.row[draggable] { cursor:grab }
+.row.target { box-shadow:inset 0 0 0 2px var(--blue); background:var(--soft) }
+.row .omit { display:none }
+#tools .add { color:var(--blue); border:1px solid #ced9ec; margin-top:12px; justify-content:center }
+#tools .drop { border:1px dashed #9db7da; background:#f6f9ff; padding:18px; text-align:center }
+#tools .drop.target { background:#dfecff; border-color:var(--blue) }
+#tools .danger, .danger { color:#ae2525 }
+#tools p { margin:13px 9px; font-size:13px; color:var(--muted) }
+#tools h2 { padding:4px 9px 8px; overflow-wrap:anywhere }
+.bottom { border-top:1px solid var(--line); justify-content:space-between; font-size:12px; padding:12px 18px 12px 8px }
+.bottom button { color:var(--muted) }
+#canvas { min-width:0; flex:1; display:flex; justify-content:center; background:#edf0f4; padding:26px }
+#paper { overflow:hidden; border-radius:5px; background:white; box-shadow:0 1px 5px #172c4617,0 7px 30px #172c4609 }
+iframe { display:block; border:none; transform-origin:top left }
+.preview aside { display:none }
+.preview #canvas { padding:0 }
+.preview #paper { border-radius:0 }
+#message { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); z-index:4; max-width:90%; width:max-content; color:white; background:#192537; border-radius:10px; padding:14px 22px; box-shadow:0 4px 18px #0002 }
+#message a { color:white; text-decoration:underline }
+dialog { width:min(440px,94vw); padding:24px; border:none; border-radius:14px; color:inherit; box-shadow:0 18px 96px #162d5140 }
+dialog::backdrop { background:#0b1e394a; backdrop-filter:blur(3px) }
+.dialog-title,.dialog-actions { justify-content:space-between; gap:8px }
+.dialog-title { margin-bottom:14px }
+h2 { font-size:19px; letter-spacing:-.04em; font-weight:600; margin:0 }
+.dialog-actions { margin-top:23px; justify-content:flex-end }
+#fields { display:grid; gap:13px }
+#fields button { border:1px solid var(--line) }
+#fields p { margin:0; overflow-wrap:anywhere }
+label { display:block; font-size:13px; font-weight:540 }
+input,textarea { display:block; margin-top:5px; border:1px solid #cfd6df; border-radius:6px; width:100%; padding:9px; font-weight:420; font-size:14px }
+textarea { resize:vertical; min-height:110px }
+#save.danger { color:white; background:#a62727 }
+@media(max-width:1000px){
+  .switch span,#preview span { display:none }
+  .switch { position:static; transform:none }
+  header { padding:0 12px }
+  #canvas { padding:14px }
+}
+@media(max-width:800px){
+  :root { --bar:60px }
+  #menu { display:inline-flex }
+  #logo { display:none }
+  aside { position:absolute; z-index:2; inset:var(--bar) auto 0 0; box-shadow:10px 0 40px #15253a19; display:none }
+  body:not(.preview).menu-open aside { display:flex }
+  header, .brand { gap:3px }
+  header button,.switch button { padding:6px }
+  #preview { margin:0 2px }
+  .primary { padding:8px 12px }
+}
+@media(max-width:590px){
+  .brand div { display:none }
+  header { padding:0 6px }
+  .switch { padding:1px }
+  #canvas { padding:7px }
+  #message { font-size:13px }
+}
