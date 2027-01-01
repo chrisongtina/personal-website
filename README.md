@@ -2,10 +2,12 @@
 
 A responsive static site for GitHub Pages. Rain & Rhythm is followed by five fictional starter projects with AI-generated images. Edit each project’s `subheading` in `content.js` to change its subtitle across the site.
 
-## [Open the private portfolio editor](https://codespaces.new/chrisongtina/personal-website?quickstart=1)
+## Private portfolio editor
 
-1. Sign in to GitHub as **chrisongtina**. Create a codespace on **main** the first time, then resume the same one on later visits. The smallest machine is enough.
-2. The editor starts automatically. If a new tab doesn't open, choose **Ports** in the bottom panel and open **Portfolio editor** on **4173** in your browser. Keep its visibility **Private**. Anyone given access to that port could publish using the codespace's permissions.
+[Create a codespace on GitHub](https://github.com/codespaces/new?repo=1520508968&ref=main) · [Resume an existing codespace](https://github.com/codespaces)
+
+1. Sign in as **chrisongtina** and use **main**. If the link doesn't open, use the green **Code** button above the [repository files](https://github.com/chrisongtina/personal-website), then **Codespaces → Create codespace on main**. The smallest machine is enough.
+2. Open the link in **OPEN-EDITOR.md** if the editor doesn't open automatically. You can also select **Ports → 4173 → Open in Browser**. Keep the port **Private**. Anyone with access to that port could publish using the codespace's permissions.
 3. Click text on the page to type. Use **Enter** to finish and **Shift+Enter** for a new line in a description. Click a project photo to open it. Select **About** to manage the bio, education and experience, or **Contact** to edit both links.
 4. Use **Add project** or drag a row in the sidebar to change the order. Drag photos onto the upload area or onto an existing photo to replace it. The first photo is the cover. The **…** menu includes moves, image descriptions and removal.
 5. Check **Desktop**, **Mobile** and **Preview**. Select **Publish → Publish to GitHub** when ready. Follow the [Pages deployment](https://github.com/chrisongtina/personal-website/actions) and check the [live portfolio](https://chrisongtina.github.io/personal-website/).
@@ -19,7 +21,7 @@ Use JPG, PNG, WebP or GIF files up to 15 MB each and 45 MB per publish. Uploaded
 
 The editor uses the private Codespaces port and its GitHub sign-in. No access token goes in the page. The server reads the latest main branch and publishes the content and new images together in one commit as chrisongtina. It leaves the workspace files and staging area alone. If you also edit files manually, pull main first. The editor rewrites the portfolio object in content.js on publish, so keep custom behavior in site.js.
 
-If your codespace predates the editor, create a new one from main. To restart the editor manually, run `node .devcontainer/editor/server.mjs` in the repository terminal.
+If your codespace predates the editor, create a new one from main. To check or restart the editor, open **Terminal → New Terminal** in the codespace and run `bash .devcontainer/editor/start.sh`. It prints your private link or the startup error.
 
 ## Personalize the site
 
