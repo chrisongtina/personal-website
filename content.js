@@ -89,11 +89,11 @@ const portfolio = {
   // Give each project a unique, permanent slug for its link.
   projects: [
     {
-      slug: "courtyard-house",
-      title: "Courtyard House",
-      location: "Kyoto, Japan",
-      year: "2025",
-      type: "Residential",
+      slug: "Sound & Rhythm",
+      title: "Sound & Rhythm",
+      location: "São Paulo, Brazil",
+      year: "Fall 2026",
+      type: "Artist Residency for 4 Musicians",
       description: "A concrete upper floor projects over the entrance, sheltering a path around the courtyard. Sliding glass walls open the living rooms to the garden beneath the canopy of a maple tree.",
       image: "images/courtyard-house.webp",
       alt: "A maple casts shadows across a concrete house with timber screens."
