@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 246">
-  <path fill="#004aad" d="M0 0h246v246H0z"/>
-  <g fill="none" stroke="white" stroke-width="8.5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 26 112 184" color="#004aad">
+  <g fill="none" stroke="currentColor" stroke-width="8.5">
     <path d="M81.6 85.5 119.2 45.4 160.6 84.4"/>
     <path d="M119.7 74.7v30.8M78.6 105.5h72.1v40"/>
     <path d="M78.6 145.5h91.6v-44.3M83 157.2v35.1h72"/>
   </g>
-  <circle fill="white" cx="98.3" cy="125.4" r="10.2"/>
+  <circle fill="currentColor" cx="98.3" cy="125.4" r="10.2"/>
 </svg>
