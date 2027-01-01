@@ -1,12 +1,17 @@
 const $ = selector => document.querySelector(selector);
-const { name: owner, contact, bio, projects } = portfolio;
+const { name: owner, email, linkedIn, resume, bio, projects } = portfolio;
 
 document.querySelectorAll("[data-name]").forEach(el => el.textContent = owner);
-document.querySelectorAll("[data-contact]").forEach(link => {
-  link.href = contact;
-  if (contact.startsWith("mailto:")) link.removeAttribute("target");
-  if (contact.startsWith("https://github.com/")) link.title = "GitHub profile";
-});
+$("#email").href = "mailto:" + email;
+$("#email span").textContent = email;
+$("#linkedin").href = linkedIn;
+$("#linkedin span").textContent = linkedIn.replace(/^https?:\/\/(www\.)?/, "");
+$("#resume").href = resume || "mailto:" + email + "?subject=CV%20request";
+if (resume) {
+  $("#resume span").textContent = "View CV";
+  $("#resume").target = "_blank";
+  $("#resume").rel = "noopener";
+}
 $("#profile p").textContent = bio;
 $("#credit").textContent = portfolio.credit || "";
 
@@ -64,23 +69,27 @@ history.scrollRestoration = "manual";
 function render(event) {
   const index = projects.findIndex(p => location.hash === "#project/" + p.slug);
   const about = location.hash === "#about";
-  const collection = !about && index === -1;
+  const contact = location.hash === "#contact";
+  const collection = !about && !contact && index === -1;
 
   $("#collection").hidden = !collection;
   $("#profile").hidden = !about;
+  $("#contact-info").hidden = !contact;
   $("#detail").hidden = index === -1;
   $('nav [aria-current]')?.removeAttribute("aria-current");
-  const active = about ? 'nav [href="#about"]' : 'nav [href="#work"]';
-  $(active).setAttribute("aria-current", "page");
+  const active = about || contact ? location.hash : "#work";
+  const navLink = $(`nav [href="${active}"]`);
+  navLink.setAttribute("aria-current", "page");
 
   if (index !== -1) {
     showProject(index);
-  } else if (about) {
-    const photo = portfolio.profileImage || projects[0];
-    $("#profile img").hidden = !photo;
-    if (photo) setImage($("#profile img"), photo);
+  } else if (about || contact) {
+    const img = about ? $("#profile img") : $("#contact-info img");
+    const photo = (about ? portfolio.profileImage : projects[1]) || projects[0];
+    img.hidden = !photo;
+    if (photo) setImage(img, photo);
   }
-  const title = about ? "About" : projects[index]?.title || "Architecture Portfolio";
+  const title = collection ? "Architecture Portfolio" : projects[index]?.title || navLink.textContent;
   document.title = owner + " — " + title;
 
   if (collection && returnPosition) {

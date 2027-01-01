@@ -4,10 +4,14 @@ A responsive static site for GitHub Pages. The six projects are fictional design
 
 ## Personalize the site
 
-1. In [content.js](content.js), set `name`, `bio`, and `contact`. The contact link opens a GitHub profile by default. Use `mailto:you@example.com` to open an email draft instead.
+1. In [content.js](content.js), set `name`, `bio`, `email`, and `linkedIn`. Enter the email address without a `mailto:` prefix.
 2. Upload your images to [images](images). Use short filenames with no spaces, and match the capitalization exactly. The grid crops covers to a 3:2 landscape frame. Detail pages show the complete images.
 3. Replace the entries in `projects` in display order. The first project provides the About image unless you set a separate `profileImage` as shown below. Give each project a permanent, unique `slug` using lowercase letters, numbers, and hyphens. Its link ends in `#project/your-slug`.
 4. Update the sample image credit in `content.js` when you replace the examples. Set it to an empty string to hide it.
+
+### Add a CV or résumé
+
+Upload a public copy of your CV as `resume.pdf` beside `index.html` and set `resume: "resume.pdf"` in [content.js](content.js). You can also use a public HTTPS link. If the field is empty, the About page lets visitors request a CV by email.
 
 ### Include drawings or more photos
 
