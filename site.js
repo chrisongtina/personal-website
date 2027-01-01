@@ -8,7 +8,7 @@ $("#linkedin").href = linkedIn;
 $("#linkedin span").textContent = linkedIn.replace(/^https?:\/\/(www\.)?/, "");
 $("#resume").href = resume || "mailto:" + email + "?subject=CV%20request";
 if (resume) {
-  $("#resume span").textContent = "View CV";
+  $("#resume span").textContent = "View résumé (PDF)";
   $("#resume").target = "_blank";
   $("#resume").rel = "noopener";
 }
