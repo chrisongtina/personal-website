@@ -52,6 +52,13 @@ const portfolio = {
       description: "I helped build wood-framed homes for local families, from framing walls and assembling roofs to installing sheathing and furnishing interiors. I also worked on solar-powered infrastructure and built custom furniture."
     },
     {
+      role: "Volunteer",
+      organization: "Second Wind Cottages",
+      dates: "Aug 2025 – Present",
+      location: "Ithaca, NY",
+      description: "Second Wind Cottages is a faith-based transitional housing community serving formerly incarcerated and unhoused residents. I maintain the grounds and clean out vacant cottages to prepare them for new residents. I also helped lay a gravel foundation for a community building."
+    },
+    {
       role: "Real Estate Investments Intern",
       organization: "NH Investment & Securities",
       dates: "Jun 2026 – Jul 2026",

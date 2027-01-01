@@ -110,9 +110,9 @@ function render(event) {
 
   if (index !== -1) {
     showProject(index);
-  } else if (about || contact) {
-    const img = about ? $("#profile img") : $("#contact-info img");
-    const photo = (about ? portfolio.profileImage : projects[1]) || projects[0];
+  } else if (about) {
+    const img = $("#profile img");
+    const photo = portfolio.profileImage || projects[0];
     img.hidden = !photo;
     if (photo) setImage(img, photo);
   }
