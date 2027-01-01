@@ -8,7 +8,7 @@ const portfolio = {
     "I’m an aspiring architect and a third-year B.Arch. student at Cornell University. I love hands-on problem solving and am especially interested in sustainable, community-centered architecture and real estate development.",
     "I fell in love with architecture while helping build a home for Santiago, a single father of six, in Ejido Zarahemla, Mexico. I first went there in June 2024 on a mission trip with my home church, Johns Creek Korean Church, and returned the following summer.",
     "I was born in Korea and lived in Charlotte, Duluth, Alpharetta, Beijing, and Seoul before moving to Ithaca.",
-    "Outside the studio, I enjoy throwing clay on the wheel and painting with watercolors. I love animals and spending time in nature, especially hiking and swimming in Ithaca’s gorges. I’m up for almost any sport, and the tennis court is one of my favorite places to meet new people."
+    "Outside the studio, I enjoy painting with watercolors and playing the acoustic guitar. I love animals and spending time in nature, especially hiking and swimming in Ithaca’s gorges. I’m up for almost any sport, and the tennis court is one of my favorite places to meet new people."
   ],
 
   education: [
